@@ -1,0 +1,12 @@
+# Build
+Make/linux*
+*.dep
+*.o
+
+# Logs / temporär
+*.log
+*.out
+
+# OpenFOAM cases (falls später drin)
+processor*
+[0-9]*
